@@ -1,0 +1,33 @@
+Aquí tienes varias ideas divididas por tipo de consulta para que pruebes:
+
+Conteos directos
+
+¿Cuántos establecimientos hay en Tampico?
+
+¿Cuántas farmacias hay en Ciudad Madero?
+
+¿Cuántos negocios de comida hay en la colonia Centro de Tampico?
+
+Rankings (top colonias, actividades o estratos)
+
+¿Cuáles son las 5 colonias con más establecimientos en Ciudad Madero?
+
+Dame el top 5 de actividades económicas en Tampico
+
+¿Cómo se distribuyen los establecimientos en Tampico por estrato de personal?
+
+Búsqueda de actividades y códigos SCIAN
+
+¿Qué actividades económicas coinciden con cafeterías o neverías?
+
+Busca actividades relacionadas con talleres mecánicos
+
+Listados de ejemplos reales
+
+Muéstrame 5 ejemplos de establecimientos en la colonia Unidad Nacional de Ciudad Madero
+
+Lista 5 negocios de abarrotes en Tampico
+
+Casos límite (para comprobar que no alucine)
+
+¿Cuántos establecimientos hay en una colonia inexistente llamada Colonia Fantasma? (debe decir que no hay resultados y no inventar cifras)

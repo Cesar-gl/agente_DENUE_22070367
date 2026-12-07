@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+```[cite: 5, 6, 26]
+
+Guarda el archivo (`Ctrl+S`) y, antes de hacer tu primer commit, verifica en la terminal o en el panel de Git de VS Code que `.env` no aparezca como archivo por subir[cite: 26, 31].
+
+¿Listo para correr la exploración con `pandas` en la terminal o prefieres que veamos de una vez `normalizar` y `cargar_datos` en `app/herramientas.py`[cite: 4, 5, 7]?

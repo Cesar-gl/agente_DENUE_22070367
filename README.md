@@ -1,7 +1,7 @@
 # Agente analista del DENUE · Tampico y Ciudad Madero
 
-- **Alumno:** COMPLETAR
-- **Número de control:** COMPLETAR
+- **Alumno:** sanchesa santiago cesar gregori
+- **Número de control:** 22070367
 - **Asignatura:** Desarrollo de Agentes Inteligentes (ACD-2504), grupo 850P-A
 - **Docente:** D. C. C. Alejandro Estrada Padilla
 - **Trabajo:** Proyecto · Unidad 1
